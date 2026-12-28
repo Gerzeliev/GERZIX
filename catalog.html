@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GERZIX — Каталог</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">GERZIX</a>
+
+            <nav class="navigation">
+                <a href="index.html">Главная</a>
+                <a href="catalog.html">Каталог</a>
+                <a href="about.html">О нас</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="catalog">
+        <div class="container">
+
+            <h1 class="catalog__title">Каталог товаров</h1>
+
+            <p class="catalog__description">
+                Выбирай технику для работы, учёбы и развлечений.
+            </p>
+
+            <!-- Карточки товаров -->
+            <div class="catalog__grid">
+
+                <article class="product-card">
+                    <div class="product-card__image">💻</div>
+                    <h2>Игровой ноутбук</h2>
+                    <p>Мощный ноутбук для игр и работы.</p>
+                    <span class="product-card__price">89 990 ₽</span>
+                    <a href="#contacts" class="button">Подробнее</a>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-card__image">🖥️</div>
+                    <h2>Монитор 27"</h2>
+                    <p>Высокое разрешение и плавная картинка.</p>
+                    <span class="product-card__price">24 990 ₽</span>
+                    <a href="#contacts" class="button">Подробнее</a>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-card__image">⌨️</div>
+                    <h2>Механическая клавиатура</h2>
+                    <p>Удобная клавиатура с подсветкой.</p>
+                    <span class="product-card__price">5 490 ₽</span>
+                    <a href="#contacts" class="button">Подробнее</a>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-card__image">🖱️</div>
+                    <h2>Игровая мышь</h2>
+                    <p>Точная сенсорная система и удобный корпус.</p>
+                    <span class="product-card__price">2 990 ₽</span>
+                    <a href="#contacts" class="button">Подробнее</a>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-card__image">🎧</div>
+                    <h2>Игровые наушники</h2>
+                    <p>Объёмный звук и чистый микрофон.</p>
+                    <span class="product-card__price">4 990 ₽</span>
+                    <a href="#contacts" class="button">Подробнее</a>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-card__image">💾</div>
+                    <h2>SSD накопитель</h2>
+                    <p>Быстрое хранение твоих данных.</p>
+                    <span class="product-card__price">7 490 ₽</span>
+                    <a href="#contacts" class="button">Подробнее</a>
+                </article>
+
+            </div>
+
+            <!-- Таблица сравнения -->
+            <section class="comparison">
+                <h2 class="comparison__title">
+                    Сравнение товаров
+                </h2>
+
+                <div class="comparison__table-wrapper">
+                    <table class="comparison__table">
+                        <thead>
+                            <tr>
+                                <th>Характеристика</th>
+                                <th>Ноутбук</th>
+                                <th>Монитор</th>
+                                <th>SSD</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Цена</td>
+                                <td>89 990 ₽</td>
+                                <td>24 990 ₽</td>
+                                <td>7 490 ₽</td>
+                            </tr>
+
+                            <tr>
+                                <td>Назначение</td>
+                                <td>Игры и работа</td>
+                                <td>Изображение</td>
+                                <td>Хранение данных</td>
+                            </tr>
+
+                            <tr>
+                                <td>Гарантия</td>
+                                <td>2 года</td>
+                                <td>2 года</td>
+                                <td>3 года</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Единственная кнопка открытия модального окна -->
+            <div style="text-align: center; margin-top: 30px;">
+                <a href="#order-modal" class="button">
+                    Как оформить заказ?
+                </a>
+            </div>
+
+            <!-- Модальное окно -->
+            <section class="modal" id="order-modal">
+                <a href="#" class="modal__overlay"></a>
+
+                <div class="modal__content">
+                    <a href="#" class="modal__close">×</a>
+
+                    <h2>Оформление заказа</h2>
+
+                    <p>
+                        Для оформления заказа свяжитесь с нами
+                        через страницу контактов.
+                    </p>
+
+                    <a href="contacts.html" class="button">
+                        Перейти к контактам
+                    </a>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="footer" id="contacts">
+        <div class="container">
+            <p>© 2026 GERZIX. Все права защищены.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
